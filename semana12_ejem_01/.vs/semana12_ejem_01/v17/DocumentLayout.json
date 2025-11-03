@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4740FBFB-9CA2-4658-AB72-671BE27533E7}|..\\semana12_ejer03\\semana12_ejer03.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejer03\\clasemetodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4740FBFB-9CA2-4658-AB72-671BE27533E7}|..\\semana12_ejer03\\semana12_ejer03.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejer03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F239A755-9040-4174-91F9-D505F6E34BE1}|..\\semana12_ejem_02\\semana12_ejem_02.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejem_02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F239A755-9040-4174-91F9-D505F6E34BE1}|..\\semana12_ejem_02\\semana12_ejem_02.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejem_02\\clasemetodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02B1C4A-EC6A-4179-A1D6-057281987F7B}|semana12_ejem_01.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejem_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02B1C4A-EC6A-4179-A1D6-057281987F7B}|semana12_ejem_01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B02B1C4A-EC6A-4179-A1D6-057281987F7B}|semana12_ejem_01.csproj|c:\\users\\upn\\desktop\\semana12_lunes\\semana12_ejem_01\\arreglos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B02B1C4A-EC6A-4179-A1D6-057281987F7B}|semana12_ejem_01.csproj|solutionrelative:arreglos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clasemetodos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejer03\\clasemetodos.cs",
+              "RelativeDocumentMoniker": "..\\semana12_ejer03\\clasemetodos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejer03\\clasemetodos.cs",
+              "RelativeToolTip": "..\\semana12_ejer03\\clasemetodos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:09:47.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejer03\\Program.cs",
+              "RelativeDocumentMoniker": "..\\semana12_ejer03\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejer03\\Program.cs",
+              "RelativeToolTip": "..\\semana12_ejer03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:08:43.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_02\\Program.cs",
+              "RelativeDocumentMoniker": "..\\semana12_ejem_02\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_02\\Program.cs",
+              "RelativeToolTip": "..\\semana12_ejem_02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:59:45.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaseMetodos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_02\\ClaseMetodos.cs",
+              "RelativeDocumentMoniker": "..\\semana12_ejem_02\\ClaseMetodos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_02\\ClaseMetodos.cs",
+              "RelativeToolTip": "..\\semana12_ejem_02\\ClaseMetodos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:03:24.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Arreglos.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_01\\Arreglos.cs",
+              "RelativeDocumentMoniker": "Arreglos.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_01\\Arreglos.cs",
+              "RelativeToolTip": "Arreglos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:22:46.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana12_lunes\\semana12_ejem_01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:17:57.219Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
